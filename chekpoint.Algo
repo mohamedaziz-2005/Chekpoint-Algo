@@ -1,0 +1,26 @@
+ALGORITHM Chekpoint
+VAR
+    cc : INTEGER := 0;
+    cw : INTEGER := 1;
+    cv : INTEGER := 0;
+
+BEGIN
+    REPEAT
+        Write ("donner un carachtere");
+        Read (ch);
+
+        cc := cc + ch ;
+        IF (ch=' ') THEN
+            cw := cw + 1 ;
+        END_IF
+        IF (ch = 'e' or ch = 'y' or ch = 'a' or ch = 'o' or ch = 'u' or ch = 'i' or ch = 'E' or ch = 'Y' or ch = 'A' or ch = 'O' or ch = 'U' or ch = 'I) THEN
+            cv := cv + 1 ; 
+        END_IF
+
+
+
+    UNTIL (ch = '.')
+    Write("Number of carachtere :", cc)
+    Write("Number of words :", cw)
+    Write("Number of vowles :", cv)
+END
